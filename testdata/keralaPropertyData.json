@@ -1,0 +1,16 @@
+{
+  "url": "https://keralaproperty.in/member/register/",
+  "expectedTitle": "Real Estate Website in Kerala - Buy, Sell, Rent | Kerala Property",
+  "userType": "Builder",
+  "registration": {
+    "name": "Test User",
+    "emailPrefix": "testuser",
+    "emailDomain": "example.com",
+    "phone": "9876543210",
+    "password": "Test@12345"
+  },
+  "screenshotPath": "screenshots/register-builder.png",
+  "screenshot2Path": "screenshots/register-builder-login.png",
+  "loginUrlPattern": "member/login/success",
+  "successMessage": "Account created."
+}
